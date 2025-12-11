@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Intolerância Religiosa</title>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#fffdf6;--accent:#ffcf6b;--ink:#222;--muted:#6b6b6b;--card-shadow:0 6px 18px rgba(20,20,50,.06)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Patrick Hand",system-ui,-apple-system,"Segoe UI",Roboto,Arial;background:linear-gradient(180deg,#f0f4ff 0%,#f7fbff 100%);color:var(--ink);padding:24px}
+    .wrap{max-width:900px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+    .logo-sq{width:64px;height:64px;background:var(--accent);border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#6b3a00;font-size:22px;transform:rotate(-4deg)}
+    header h1{font-size:28px;letter-spacing:.6px}
+    header p{margin-top:6px;font-size:14px;color:var(--muted)}
+    main{background:var(--paper);padding:20px;border-radius:12px;box-shadow:var(--card-shadow);border:1px solid rgba(0,0,0,0.03)}
+    h2{margin-top:8px;margin-bottom:8px;font-size:20px}
+    .intro{font-size:15px;margin-bottom:12px;color:var(--ink)}
+    .card{background:#fff;padding:12px;border-radius:10px;margin-bottom:12px;box-shadow:0 4px 10px rgba(10,10,30,.04);border:1px dashed rgba(0,0,0,0.05)}
+    ul{margin-left:18px;margin-top:8px;color:var(--muted)}
+    li{margin-bottom:6px}
+    footer{margin-top:14px;text-align:center;color:var(--muted);font-size:13px}
+    .stick{max-width:100%;border-radius:8px;display:block;margin:8px 0;box-shadow:0 6px 18px rgba(20,20,50,.06)}
+    @media (max-width:520px){header h1{font-size:22px}.logo-sq{width:52px;height:52px;font-size:18px}body{padding:16px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo-sq" aria-hidden="true">AM</div>
+      <div>
+        <h1>Discriminação</h1>
+        <p>Coisas que eu fiz, escritas do meu jeito</p>
+      </div>
+    </header>
+    <main>
+      <section class="card">
+        <h2>Oi! Eu sou Israelyne.</h2>
+        <p class="intro">A intolerância religiosa é um problema social que acontece quando uma pessoa ou grupo não respeita a crença, a fé ou a prática espiritual de outras pessoas. Ela pode aparecer em forma de preconceito, discriminação, violência simbólica ou até agressões físicas. Esse tipo de comportamento fere a liberdade individual e vai contra direitos básicos, pois todas as pessoas têm o direito de escolher sua religião — ou nenhuma — sem serem julgadas ou atacadas por isso. No Brasil, onde existe uma grande diversidade de tradições religiosas, a intolerância ainda atinge principalmente religiões de matriz africana, mas afeta também outras denominações. Falar sobre esse tema é importante para promover respeito, diálogo e garantir que todas as pessoas possam viver sua fé de maneira livre e segura.</p>
+        <p>Entenda como ela acontece</p>
+      </section>
+      <section class="card">
+        <h2>Projetos</h2>
+        <ul>
+          <li><strong>Projeto 1:</strong> Mini-site sobre um assunto muito importante.</li>
+          <li><strong>Projeto 2:</strong> Experimento em HTML/CSS.</li>
+          <li><strong>Projeto 3:</strong> Trabalho da escola</li>
+        </ul>
+      </section>
+       <section class="card" id="contato">
+        <h2>Contato</h2>
+        <p style="color:var(--muted)">franciscalyne115@gmail.com</p>
+      </section>
+    </main>
+    <footer>Feito por mim — <span id="ano"></span></footer>
+  </div>
+  <script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
+</body>
+</html>
